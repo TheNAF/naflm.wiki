@@ -13,6 +13,6 @@ Creating an Issue before doing any development is a good way to foster discussio
 As best you can, try to make your Pull Request description very readable. We're interested in reading about **why** you made a change, not how. If there are any hacks, or points in the code that you weren't sure of, please point them out too!
 
 ## Deployments
-We're using Travis CI to automatically deploy committed code to http://thenafdev.obblm.com/. This will run almost immediately after commit, but it give some time before checking. 
+We're using Travis CI (https://travis-ci.org/TheNAF/naflm) to automatically deploy committed code to http://thenafdev.obblm.com/. This will run almost immediately after commit, but it give some time before checking. 
 
 We should be doing full deployments to http://thenaf.obblm.com/ when we're comfortable with the code. There isn't, and should not be, an automatic deployment here.
