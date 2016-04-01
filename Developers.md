@@ -13,6 +13,7 @@ If you need to edit settings.php or settings_1.php to make your feature work, be
 If you aren't changing these files, be sure to set them `assume-unchanged` like this:
 
 `git update-index --assume-unchanged settings.php`
+
 `git update-index --assume-unchanged localsettings\settings_1.php`
 
 Or if you use TortoiseGit, set `Skip Worktree` on the file. 
