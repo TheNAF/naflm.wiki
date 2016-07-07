@@ -29,10 +29,10 @@ We're using Travis CI (https://travis-ci.org/TheNAF/naflm) to automatically depl
 We should be doing full deployments to http://thenaf.obblm.com/ when we're comfortable with the code. There isn't, and should not be, an automatic deployment here.
 
 # Database
-As of 1.1, there is code to check and automatically run SQL upgrade scripts. In the 1.1 release, admins will log into the system and will be prompted to navigate to `upgrade.php` to upgrade their database to 101. In the 1.2 release and any future releases, SQL upgrade scripts will be run automatically upon first login by an admin.
+As of 1.1, there is code to check and automatically run SQL upgrade scripts. In the 1.1 release, admins will log into the system and NAFLM will run through **every** upgrade script from 075 onwards. In the 1.2 release and any future releases, SQL upgrade scripts will be run automatically upon **first login by an admin**, and will only run those scripts from the last known version to the current one.
 
 ## thenafdev
-The database upgrade code checks to see if the _current database version_ (found in the database table `version`) is less than the _stated database version_ (found in settings.php). 
+The database upgrade code checks to see if the _current database version_ (found in the database table `version`) is less than the _stated database version_ (found in settings_default.php). 
 
 For development, this condition will _never be true_ after the first deployment. Because of this, developers doing SQL upgrades will have to manually run the `upgrade.php` script on thenafdev to have their changes seen in the database. 
 
@@ -41,6 +41,6 @@ Ensure your SQL upgrade scripts can be run more than once.
 ## How To
 `/lib/mysql_upgrade_queries.php` has a variable $upgradeSQLs that is a list of versions. If you need an upgrade script run, add your script text to the version we're currently developing for. So if we were working on version 1.1, you would add to the list `101`. 
 
-Ensure that you number future database upgrade versions only by the "to" number. Previous upgrades had "from-to", and this is not as helpful as simply "to".
+Ensure that you number future database upgrade versions only by the "to" number, and ensure they are integers. Previous upgrades had "from-to", and this is not as helpful as simply "to".
 
-`/upgrade.php` has a simple table of available upgrades. You should add to this list so that development scripts can be run on thenafdev (see above). After 1.1, development is the only reason to keep this file up to date.
+Ensure that `settings_default.php` has the number of `$db_version` updated to the version of NAFLM that is being deployed. This number must always be increasing! NAFLM 1.0 is 100, NAFLM 1.1 is 101, etc. 
