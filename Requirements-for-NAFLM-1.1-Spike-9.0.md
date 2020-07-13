@@ -18,7 +18,7 @@ Hosting OBBLM yourself also requires you to be able to edit some of the files ne
 Pre-installed OBBLM paid hosting is available at [http://mercuryvps.com](http://mercuryvps.com). 
 
 ## Using this Wiki
-This Wikiis meant for use by either the Global Commissioner and or a local League Commissioner, down to the your Coachs.  It contains the basics to setup a league and create organised play.  Everything referenced in this document is found in the Admin menu or on the server.  The other menu’s will be contained in a later manual for users that will go through the additional menus of NAFLM.
+This Wiki is meant for use by either the Global Commissioner and or a local League Commissioner, down to the your Coachs.  It contains the basics to setup a league and create organised play.  Everything referenced in this document is found in the Admin menu or on the server.  The other menu’s will be contained in a later manual for users that will go through the additional menus of NAFLM.
 
 ## Before you install…
 … make sure you are aware of your options.  This version of NAFLM (OBBLM) has delivered changes that make a multi league solution not only possible, but perhaps also the best solution for many leagues out there, with distinct advantages over self-hosting.  If you are not sure that self-hosting is for you, read up on the NAF Hosted Leagues section later in this wiki.
