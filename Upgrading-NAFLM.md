@@ -10,3 +10,6 @@ This is your league specific settings including front page layout. Do not copy o
 
 * **css\stylesheetX.css** (e.g. stylesheet6.css or stylesheetredblack.css)
 Check which theme you are using. Rename to stylesheet{New Name}.css (e.g. stylesheetnaflm.css). Select in the Admin -> League Preferences Administration page for all leagues that us it.
+
+* **images\Any modified files**
+Check no images are custom to your league. Ensure you keep any that are.
