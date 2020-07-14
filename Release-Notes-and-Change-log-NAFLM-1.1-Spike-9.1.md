@@ -1,3 +1,6 @@
+## 9.1 Change log
+-corrected  lang\translations.xml caused an error with the Bombardier skill
+
 ## Installer
 Fixed the database installer, that was referring to LRB6 Data
 ## Team Data Files
