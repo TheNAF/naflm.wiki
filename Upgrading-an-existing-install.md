@@ -33,7 +33,7 @@ Game data files are;
 Identify and keep the following files aside from your **existing** install as you will need them in full, or to reference to them later on;
 * **settings.php**
 This file has your install specific settings, of special note is **MySQL database settings**, without these being copied over exactly the same, your install will not be able to access the database.
-* **settings_modules**
+* **settings_modules.php**
 Module control, in most instances there is no need to keep this, but check you have no changes to the defaults here.
 * **localsettings\settings_x.php** (e.g. settings_3.php)
 This is your league specific settings including front page layout. Do not copy over the file you are using.
