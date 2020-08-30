@@ -4,17 +4,17 @@
 **Some of the steps below, if not completed correctly, could corrupt your OBBLM/NAFLM database and make it not only unusable, but render your existing history unusable, it is for this reason we ask you to back up.**
 
 ## Basic Steps
-1. Back up install directory
-2. Back up SQL database
-3. Determine existing version
-4. Determine game data compatibility
-5. Keep key files and settings
-6. Install package
-7. Remove install.php
-8. Change PHP version
-9. Replace files/settings
-10. Run core panel tasks
-11. Play some Blood Bowl!
+1. [Back up install directory](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#1-back-up-install-directory)
+2. [Back up SQL database](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#2-back-up-sql-database)
+3. [Determine existing version](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#3-determine-existing-version)
+4. [Determine game data compatibility](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#4-determine-game-data-compatibility)
+5. [Keep key files and settings](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#5-keep-key-files-and-settings)
+6. [Install package](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#6-install-package)
+7. [Remove install.php](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#7-remove-installphp)
+8. [Change PHP version](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#8-change-php-version-naflm-20-and-later-only)
+9. [Replace files/settings](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#9-replace-filessettings)
+10. [Run core panel tasks](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#10-run-core-panel-tasks)
+11. [Play some Blood Bowl!](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#11-play-some-blood-bowl)
 
 ## 1. Back up install directory
 How you do this will depend on your hosting provider/manager software. Generally connect via FTP to your portal installation directory and copy to an offline source.
