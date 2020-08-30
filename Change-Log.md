@@ -16,6 +16,7 @@ PHP 7 support implimented by dannyuk1982 and snotlingorc
 * Spike 10 support
 * Various fixes to other races icons
 * Fixed an issue stopping Simyin PDF rosters showing
+* Custom teams are now off by default, if you turn them on be sure to use the Sync tasks
 
 ## NAFLM 1.1, Spike 9.1 - Change log
 corrected  lang\translations.xml caused an error with the Bombardier skill
