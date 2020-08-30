@@ -1,7 +1,7 @@
 # NAFLM Change log
 
 ## NAFLM 2.0, Spike 10.0 - Change log
-Major update, please insure the [Upgrade instructions](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install) are followed in full if you are not doing a fresh install.
+Major update, please ensure the [Upgrade instructions](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install) are followed in full if you are not doing a fresh install.
 ### PHP support
 PHP 7 support implimented by dannyuk1982 and snotlingorc
 
