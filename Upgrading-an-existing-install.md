@@ -11,9 +11,10 @@
 5. Keep key files and settings
 6. Install package
 7. Remove install.php
-8. Replace files/settings
-9. Run core panel tasks
-10. Play some Blood Bowl!
+8. Change PHP version
+9. Replace files/settings
+10. Run core panel tasks
+11. Play some Blood Bowl!
 
 ## 1. Back up install directory
 How you do this will depend on your hosting provider/manager software. Generally connect via FTP to your portal installation directory and copy to an offline source.
@@ -47,9 +48,11 @@ Check no images are custom to your league. Ensure you keep any that are.
 Overwrite all existing files.
 ## 7. Remove install.php
 Failure to remove will stop your portal from loading.
-## 8. Replace files/settings
+## 8. Change PHP version _(NAFLM 2.0 and later only)_
+In your hosting manager locate your PHP Version Selector and set it to PHP 7.4, as all hosting providers are different you may need to talk to them about how to set this if you cannot locate the setting.
+## 9. Replace files/settings
 Replace the sections identified in step 5 as needed, or the complete files if required.
-## 9. Run core panel tasks 
+## 10. Run core panel tasks 
 Log in to your portal. Access Admin -> OBBLM core panel and run **all four** tasks.
-## 10. Play some Blood Bowl!
+## 11. Play some Blood Bowl!
 All praise Nuffle!
