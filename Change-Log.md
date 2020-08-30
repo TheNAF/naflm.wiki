@@ -6,7 +6,7 @@ Major update, please ensure the [Upgrade instructions](https://github.com/TheNAF
 PHP 7 support implimented by dannyuk1982 and snotlingorc
 
 ### NAFLM
-* PDF Roster changed, will now only show inducement items the team has selected in the inducement try outs page, can display all available on the PDF roster itself.
+* PDF Roster changed, will now only show inducement items the team has selected in the inducement try outs page.
 * CRP rules removed from menu
 * Current rosters will now show in menu
 * Inducement card budget error on XAMPP installs resolved
