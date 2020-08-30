@@ -10,9 +10,17 @@ If you are using a webhost that has a MySQL wizard this step is very quick.
 
 Please note down the database name and username, and password when you create the database.
 
-* CREATE PROCEDURE
-* CREATE FUNCTION
-* or CREATE ROUTINE (contains both CREATE PROCEDURE and CREATE FUNCTION).
+### Required Permissions
+* ALTER
+* ALTER ROUTINE
+* CREATE
+* CREATE ROUTINE
+* DELETE
+* DROP
+* INDEX
+* INSERT
+* SELECT
+* UPDATE
 
 ## Downloading the Software
 
