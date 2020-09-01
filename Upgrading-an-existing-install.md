@@ -16,6 +16,7 @@
 10. [Replace files/settings](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#9-replace-filessettings)
 11. [Run core panel tasks](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#10-run-core-panel-tasks)
 12. [Play some Blood Bowl!](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#11-play-some-blood-bowl)
+[Appendix (Known Issues)](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install/_edit#appendix)
 
 ## 1. Back up install directory
 How you do this will depend on your hosting provider/manager software. Generally connect via FTP to your portal installation directory and copy to an offline source.
@@ -60,14 +61,17 @@ Open both your old and new settings.php file and copy all settings individually 
 2. House ranking systems - it will best for most users to copy the entire section from the old file and replace the same section in the new file entirely.
 ## 10. Replace files/settings
 Replace the sections identified in step 5 as needed, or the complete files if required.
-## 12. Run core panel tasks 
+## 11. Run core panel tasks 
 Log in to your portal. Access Admin -> OBBLM core panel and run **all four** tasks.
-## 13. Play some Blood Bowl!
+## 12. Play some Blood Bowl!
 All praise Nuffle!
-## 14. Known upgrade issues
-Some very old installs of OBBLM may not have been updated in the above mentioned way, and this can cause issues with some some player and team table fields not updating the team race, yet other teams of the same race or player type may translate correctly. This usually shows as `TRANSLATION ERR ! race/OLDRACE` e.g. `TRANSLATION ERR ! race/elf` in the teams list or in the roster view the player icon will be missing and instead it will have a broken image icon and the text _player avatar_ (these players can also not accept a skill up when enough SPP is accrued).
+## Appendix
+### Known upgrade issue
+Some old installs of OBBLM may not have been updated in the above mentioned way, and this can cause issues with some some player and team table fields not updating the team race, yet other teams of the same race or player type may translate correctly. 
 
-The best way to fix this is with the console commands in phpMyAdmin;
+This usually shows as `TRANSLATION ERR ! race/OLDRACE` e.g. `TRANSLATION ERR ! race/elf` in the teams list or in the roster view the player icon will be missing and instead it will have a broken image icon and the text _player avatar_ (these players can also not accept a skill up when enough SPP is accrued).
+
+If this issue can not be fixed by [running the core admin tasks](https://github.com/TheNAF/naflm/wiki/Upgrading-an-existing-install#10-run-core-panel-tasks) you may need to fix it manually with the following console commands in phpMyAdmin module of your hosting provider;
 
 Once you have navigated to the correct database (it is the one named in your settings.php file) use the console option at the lower part of the page to paste in the following text and of the page and run by pressing **Ctrl+Enter**;
 ```
