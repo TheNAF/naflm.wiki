@@ -15,6 +15,7 @@ PHP 7 support implimented by dannyuk1982 and snotlingorc
 ### Team content
 * Spike 10 support
 * Various fixes to other races icons
+* Some more French translations added
 * Fixed an issue stopping Simyin PDF rosters showing
 * Custom teams are now off by default, if you turn them on be sure to use the Sync tasks
 
