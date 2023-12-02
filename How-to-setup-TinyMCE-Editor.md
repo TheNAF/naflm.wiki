@@ -9,6 +9,7 @@ To configure TinyMCE Editor for your OBBLM site, just do the following steps.
 ![image](https://github.com/TheNAF/naflm/assets/5065918/d0dcde04-1581-413c-bd5c-699344491c15)
 
 4.  Enter a description of the key you're generating.  Then select the Key Length.  You have a choice of 2048 or 4096.  I personally used 2048, but you can choose which you want.
+
 ![image](https://github.com/TheNAF/naflm/assets/5065918/22c555ec-d3e3-4e27-81ae-8fb1219a7279)
 
 5.  Once you've created the keypair, you must download it.  Note this is a ONE TIME option.  If you don't download it, you'll have to generate a new pair.
