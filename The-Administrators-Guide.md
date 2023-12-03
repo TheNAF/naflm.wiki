@@ -12,4 +12,5 @@ It is suggested that you follow these in order as they appear here.
 * [NAF Hosted Leagues](NAF-Hosted-Leagues)
 * [Advanced Settings](Advanced-Settings)
 * [Upgrading NAFLM to the latest version](Upgrading-an-existing-install)
+* [Setting up TinyMCE](How-to-setup-TinyMCE-Editor)
 
